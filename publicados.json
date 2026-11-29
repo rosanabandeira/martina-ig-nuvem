@@ -1,766 +1,762 @@
 {
- "bf_2511": {
-  "em": "2026-11-25 20:02",
-  "status": "publicado"
- },
- "bf_2611": {
-  "em": "2026-11-26 20:02",
-  "status": "publicado"
- },
- "bf_2711": {
-  "em": "2026-11-27 20:02",
-  "status": "publicado"
- },
- "bf_2811": {
-  "em": "2026-11-28 19:43",
-  "status": "publicado"
- },
- "cg_20261104": {
-  "em": "2026-11-04 12:51",
-  "status": "falhou"
- },
- "cg_20261104_r1211": {
-  "em": "2026-11-12 07:04",
-  "status": "publicado"
- },
- "cg_20261105": {
-  "em": "2026-11-05 09:33",
-  "status": "falhou"
- },
- "cg_20261106": {
-  "em": "2026-11-06 12:54",
-  "status": "publicado"
- },
- "cg_20261109": {
-  "em": "2026-11-09 15:30",
-  "status": "publicado"
- },
- "cg_20261110": {
-  "em": "2026-11-10 13:00",
-  "status": "falhou"
- },
- "cg_20261110_r1111": {
-  "em": "2026-11-11 12:55",
-  "status": "publicado"
- },
- "cg_20261112": {
-  "em": "2026-11-12 07:04",
-  "status": "tentando"
- },
- "cg_20261113": {
-  "em": "2026-11-13 07:04",
-  "status": "tentando"
- },
- "cg_20261114": {
-  "em": "2026-11-14 07:03",
-  "status": "tentando"
- },
- "cg_20261115": {
-  "em": "2026-11-15 07:03",
-  "status": "tentando"
- },
- "cg_20261116": {
-  "em": "2026-11-16 07:03",
-  "status": "tentando"
- },
- "cg_20261117": {
-  "em": "2026-11-17 07:02",
-  "status": "tentando"
- },
- "cg_20261118": {
-  "em": "2026-11-18 07:02",
-  "status": "tentando"
- },
- "cg_20261119": {
-  "em": "2026-11-19 07:02",
-  "status": "publicado"
- },
- "cg_20261123": {
-  "em": "2026-11-23 07:02",
-  "status": "tentando"
- },
- "cg_20261124": {
-  "em": "2026-11-24 07:02",
-  "status": "tentando"
- },
- "cg_20261125": {
-  "em": "2026-11-25 07:02",
-  "status": "tentando"
- },
- "cg_20261126": {
-  "em": "2026-11-26 12:55",
-  "status": "publicado"
- },
- "cg_20261127": {
-  "em": "2026-11-27 08:18",
-  "status": "publicado"
- },
- "cg_20261128": {
-  "em": "2026-11-28 07:02",
-  "status": "tentando"
- },
- "noticia_2026-10-29_feed": {
-  "em": "2026-10-29 08:17",
-  "status": "publicado"
- },
- "noticia_2026-10-29_story": {
-  "em": "2026-10-29 08:17",
-  "status": "publicado"
- },
- "noticia_2026-11-02_feed": {
-  "em": "2026-11-02 18:40",
-  "status": "publicado"
- },
- "noticia_2026-11-02_story": {
-  "em": "2026-11-02 18:40",
-  "status": "publicado"
- },
- "noticia_2026-11-03_feed": {
-  "em": "2026-11-03 19:15",
-  "status": "publicado"
- },
- "noticia_2026-11-03_story": {
-  "em": "2026-11-03 19:15",
-  "status": "publicado"
- },
- "noticia_2026-11-11_feed": {
-  "em": "2026-11-11 08:17",
-  "status": "publicado"
- },
- "noticia_2026-11-11_story": {
-  "em": "2026-11-11 08:17",
-  "status": "publicado"
- },
- "noticia_2026-11-12_feed": {
-  "em": "2026-11-12 07:21",
-  "status": "publicado"
- },
- "noticia_2026-11-12_story": {
-  "em": "2026-11-12 07:22",
-  "status": "publicado"
- },
- "noticia_2026-11-13_feed": {
-  "em": "2026-11-13 07:21",
-  "status": "publicado"
- },
- "noticia_2026-11-13_story": {
-  "em": "2026-11-13 07:22",
-  "status": "publicado"
- },
- "noticia_2026-11-14_feed": {
-  "em": "2026-11-14 07:21",
-  "status": "publicado"
- },
- "noticia_2026-11-14_story": {
-  "em": "2026-11-14 07:22",
-  "status": "publicado"
- },
- "noticia_2026-11-16_feed": {
-  "em": "2026-11-16 07:21",
-  "status": "publicado"
- },
- "noticia_2026-11-16_story": {
-  "em": "2026-11-16 07:23",
-  "status": "publicado"
- },
- "noticia_2026-11-17_feed": {
-  "em": "2026-11-17 07:20",
-  "status": "publicado"
- },
- "noticia_2026-11-17_story": {
-  "em": "2026-11-17 07:21",
-  "status": "publicado"
- },
- "noticia_2026-11-18_feed": {
-  "em": "2026-11-18 07:20",
-  "status": "publicado"
- },
- "noticia_2026-11-18_story": {
-  "em": "2026-11-18 07:21",
-  "status": "publicado"
- },
- "noticia_2026-11-19_feed": {
-  "em": "2026-11-19 07:02",
-  "status": "publicado"
- },
- "noticia_2026-11-19_story": {
-  "em": "2026-11-19 07:03",
-  "status": "publicado"
- },
- "noticia_2026-11-23_feed": {
-  "em": "2026-11-23 07:20",
-  "status": "publicado"
- },
- "noticia_2026-11-23_story": {
-  "em": "2026-11-23 07:21",
-  "status": "publicado"
- },
- "noticia_2026-11-24_feed": {
-  "em": "2026-11-24 07:20",
-  "status": "publicado"
- },
- "noticia_2026-11-24_story": {
-  "em": "2026-11-24 07:21",
-  "status": "publicado"
- },
- "noticia_2026-11-26_feed": {
-  "em": "2026-11-26 08:17",
-  "status": "publicado"
- },
- "noticia_2026-11-26_story": {
-  "em": "2026-11-26 08:18",
-  "status": "publicado"
- },
- "noticia_2026-11-27_feed": {
-  "em": "2026-11-27 08:18",
-  "status": "publicado"
- },
- "noticia_2026-11-27_story": {
-  "em": "2026-11-27 08:19",
-  "status": "publicado"
- },
- "noticia_2026-11-28_feed": {
-  "em": "2026-11-28 07:20",
-  "status": "publicado"
- },
- "noticia_2026-11-28_story": {
-  "em": "2026-11-28 07:21",
-  "status": "publicado"
- },
- "noticia_2026-11-29_feed": {
-  "em": "2026-11-29 11:06",
-  "status": "publicado"
- },
- "noticia_2026-11-29_story": {
-  "em": "2026-11-29 11:07",
-  "status": "publicado"
- },
- "s13_postnovo_0210": {
-  "em": "2026-10-02 18:47",
-  "status": "publicado_manual"
- },
- "s13_postnovo_0510": {
-  "em": "2026-10-05 12:51",
-  "status": "publicado_manual"
- },
- "s13_postnovo_0710": {
-  "em": "2026-10-07 13:09",
-  "status": "publicado_manual"
- },
- "s13_postnovo_0910": {
-  "em": "2026-10-09 12:53",
-  "status": "publicado_manual"
- },
- "s13_postnovo_1310": {
-  "em": "2026-10-13 12:54",
-  "status": "publicado_manual"
- },
- "s13_postnovo_1510": {
-  "em": "2026-10-15 12:51",
-  "status": "publicado_manual"
- },
- "s13_qua07_aluguel": {
-  "em": "2026-10-07 13:08",
-  "status": "publicado_manual"
- },
- "s13_qua21_pinheiros": {
-  "em": "2026-10-21 12:51",
-  "status": "publicado_manual"
- },
- "s13_qui15_galeria": {
-  "em": "2026-10-15 12:50",
-  "status": "publicado_manual"
- },
- "s13_qui22_juros": {
-  "em": "2026-10-22 13:34",
-  "status": "publicado"
- },
- "s13_qui29_localizacao": {
-  "em": "2026-10-29 13:01",
-  "status": "publicado"
- },
- "s13_seg05_duaspessoas": {
-  "em": "2026-10-05 12:50",
-  "status": "publicado_manual"
- },
- "s13_seg19_obra": {
-  "em": "2026-10-19 12:59",
-  "status": "publicado_manual"
- },
- "s13_seg26_juros": {
-  "em": "2026-10-26 12:52",
-  "status": "publicado"
- },
- "s13_sex02_entrada": {
-  "em": "2026-10-02 18:47",
-  "status": "publicado_manual"
- },
- "s13_sex09_pergunta": {
-  "em": "2026-10-09 12:52",
-  "status": "publicado_manual"
- },
- "s13_sex23_decorado": {
-  "em": "2026-10-23 12:47",
-  "status": "publicado"
- },
- "s13_stories_0210": {
-  "em": "2026-10-02 18:47",
-  "status": "publicado_manual"
- },
- "s13_stories_0310": {
-  "em": "2026-10-03 12:48",
-  "status": "publicado_manual"
- },
- "s13_stories_0410": {
-  "em": "2026-10-04 11:49",
-  "status": "publicado_manual"
- },
- "s13_stories_0510": {
-  "em": "2026-10-05 12:49",
-  "status": "publicado_manual"
- },
- "s13_stories_0610": {
-  "em": "2026-10-06 12:49",
-  "status": "publicado_manual"
- },
- "s13_stories_0710": {
-  "em": "2026-10-07 13:07",
-  "status": "publicado_manual"
- },
- "s13_stories_0810": {
-  "em": "2026-10-08 12:49",
-  "status": "publicado_manual"
- },
- "s13_stories_0910": {
-  "em": "2026-10-09 12:48",
-  "status": "parcial_story1_ok_resto_em_s13_stories_0910_resto"
- },
- "s13_stories_0910_resto": {
-  "em": "2026-10-09 12:51",
-  "status": "publicado_manual"
- },
- "s13_stories_1010": {
-  "em": "2026-10-10 12:48",
-  "status": "publicado_manual"
- },
- "s13_stories_1110": {
-  "em": "2026-10-11 12:47",
-  "status": "publicado_manual"
- },
- "s13_stories_1210": {
-  "em": "2026-10-12 12:58",
-  "status": "publicado_manual"
- },
- "s13_stories_1310": {
-  "em": "2026-10-13 12:49",
-  "status": "publicado_manual"
- },
- "s13_stories_1410": {
-  "em": "2026-10-14 12:48",
-  "status": "publicado_manual"
- },
- "s13_stories_1510": {
-  "em": "2026-10-15 12:49",
-  "status": "publicado_manual"
- },
- "s13_stories_1610": {
-  "em": "2026-10-16 12:49",
-  "status": "publicado_manual"
- },
- "s13_stories_1710": {
-  "em": "2026-10-17 11:09",
-  "status": "publicado_manual"
- },
- "s13_stories_1810": {
-  "em": "2026-10-18 12:47",
-  "status": "publicado"
- },
- "s13_stories_1910": {
-  "em": "2026-10-19 12:58",
-  "status": "publicado_manual"
- },
- "s13_stories_2010": {
-  "em": "2026-10-20 12:51",
-  "status": "publicado_manual"
- },
- "s13_stories_2110": {
-  "em": "2026-10-21 12:50",
-  "status": "publicado_manual"
- },
- "s13_stories_2210": {
-  "em": "2026-10-22 12:56",
-  "status": "publicado_manual"
- },
- "s13_stories_2310": {
-  "em": "2026-10-23 09:34",
-  "status": "publicado"
- },
- "s13_stories_2410": {
-  "em": "2026-10-24 09:34",
-  "status": "publicado"
- },
- "s13_stories_2510": {
-  "em": "2026-10-25 09:34",
-  "status": "publicado"
- },
- "s13_stories_2610": {
-  "em": "2026-10-26 09:34",
-  "status": "publicado"
- },
- "s13_stories_2710": {
-  "em": "2026-10-27 09:34",
-  "status": "publicado"
- },
- "s13_stories_2810": {
-  "em": "2026-10-28 09:34",
-  "status": "publicado"
- },
- "s13_stories_2910": {
-  "em": "2026-10-29 09:34",
-  "status": "publicado"
- },
- "s13_stories_galeria_1510": {
-  "em": "2026-10-15 20:37",
-  "status": "publicado"
- },
- "s13_ter13_achadinho": {
-  "em": "2026-10-13 12:51",
-  "status": "publicado_manual"
- },
- "s13_ter27_itaim": {
-  "em": "2026-10-27 12:49",
-  "status": "publicado"
- },
- "s14_qua04_planta_reel": {
-  "em": "2026-11-04 13:02",
-  "status": "publicado"
- },
- "s14_qua28_ganho_ep": {
-  "em": "2026-10-28 12:55",
-  "status": "publicado"
- },
- "s14_seg02_roi_carrossel": {
-  "em": "2026-11-27 13:01",
-  "status": "publicado"
- },
- "s14_sex30_roi_reel": {
-  "em": "2026-10-30 13:02",
-  "status": "publicado"
- },
- "s15_ganho_caiubi_r1711": {
-  "em": "2026-11-17 20:03",
-  "status": "publicado"
- },
- "s15_postnovo_0211": {
-  "em": "2026-11-02 13:10",
-  "status": "publicado"
- },
- "s15_postnovo_0411": {
-  "em": "2026-11-04 13:10",
-  "status": "publicado"
- },
- "s15_postnovo_0911": {
-  "em": "2026-11-09 13:10",
-  "status": "publicado"
- },
- "s15_postnovo_1111": {
-  "em": "2026-11-11 13:10",
-  "status": "publicado"
- },
- "s15_postnovo_1311": {
-  "em": "2026-11-13 13:10",
-  "status": "tentando"
- },
- "s15_postnovo_1910": {
-  "em": "2026-10-19 15:41",
-  "status": "publicado"
- },
- "s15_postnovo_2110": {
-  "em": "2026-10-21 14:05",
-  "status": "publicado"
- },
- "s15_postnovo_2210": {
-  "em": "2026-10-22 13:34",
-  "status": "publicado"
- },
- "s15_postnovo_2310": {
-  "em": "2026-10-23 12:47",
-  "status": "publicado"
- },
- "s15_postnovo_2610": {
-  "em": "2026-10-26 12:52",
-  "status": "publicado"
- },
- "s15_postnovo_2710": {
-  "em": "2026-10-27 12:49",
-  "status": "publicado"
- },
- "s15_postnovo_2910": {
-  "em": "2026-10-29 13:10",
-  "status": "publicado"
- },
- "s15_postnovo_3010": {
-  "em": "2026-10-30 13:10",
-  "status": "publicado"
- },
- "s15_qua11_fluxo_padrao": {
-  "em": "2026-11-11 13:01",
-  "status": "publicado"
- },
- "s15_seg09_alavancagem": {
-  "em": "2026-11-20 13:01",
-  "status": "publicado"
- },
- "s15_sex06_ganho_caiubi": {
-  "em": "2026-11-06 13:01",
-  "status": "falhou"
- },
- "s15_sex13_ciclo": {
-  "em": "2026-11-25 18:35",
-  "status": "publicado"
- },
- "s15_stories_0111": {
-  "em": "2026-11-01 09:34",
-  "status": "publicado"
- },
- "s15_stories_0211": {
-  "em": "2026-11-02 09:34",
-  "status": "publicado"
- },
- "s15_stories_0311": {
-  "em": "2026-11-03 09:34",
-  "status": "publicado"
- },
- "s15_stories_0411": {
-  "em": "2026-11-04 09:34",
-  "status": "publicado"
- },
- "s15_stories_0511": {
-  "em": "2026-11-05 09:34",
-  "status": "publicado"
- },
- "s15_stories_0611": {
-  "em": "2026-11-06 09:34",
-  "status": "publicado"
- },
- "s15_stories_0711": {
-  "em": "2026-11-07 09:34",
-  "status": "publicado"
- },
- "s15_stories_0811": {
-  "em": "2026-11-08 09:34",
-  "status": "publicado"
- },
- "s15_stories_0911": {
-  "em": "2026-11-09 09:34",
-  "status": "publicado"
- },
- "s15_stories_1011": {
-  "em": "2026-11-10 09:34",
-  "status": "publicado"
- },
- "s15_stories_1111": {
-  "em": "2026-11-11 09:34",
-  "status": "publicado"
- },
- "s15_stories_1211": {
-  "em": "2026-11-12 07:22",
-  "status": "publicado"
- },
- "s15_stories_1311": {
-  "em": "2026-11-13 07:21",
-  "status": "publicado"
- },
- "s15_stories_3010": {
-  "em": "2026-10-30 09:34",
-  "status": "publicado"
- },
- "s15_stories_3110": {
-  "em": "2026-10-31 09:34",
-  "status": "publicado"
- },
- "s16_postnovo_0611": {
-  "em": "2026-11-06 13:10",
-  "status": "publicado"
- },
- "s16_postnovo_1611": {
-  "em": "2026-11-16 13:10",
-  "status": "publicado"
- },
- "s16_postnovo_2810": {
-  "em": "2026-10-28 12:56",
-  "status": "publicado"
- },
- "s16_qua18_juros_renda": {
-  "em": "2026-11-02 13:01",
-  "status": "publicado"
- },
- "s16_seg16_ciclo": {
-  "em": "2026-11-09 13:01",
-  "status": "publicado"
- },
- "s16_seg16_ganho_cotovia": {
-  "em": "2026-11-16 13:01",
-  "status": "publicado"
- },
- "s16_seg23_roi_placar": {
-  "em": "2026-11-13 13:01",
-  "status": "publicado"
- },
- "s16_sex20_juros_4": {
-  "em": "2026-11-18 13:01",
-  "status": "publicado"
- },
- "s16_sex27_ate_chave": {
-  "em": "2026-11-23 13:00",
-  "status": "tentando"
- },
- "s17_postnovo_1811": {
-  "em": "2026-11-18 13:10",
-  "status": "publicado"
- },
- "s17_postnovo_2011": {
-  "em": "2026-11-20 13:10",
-  "status": "publicado"
- },
- "s17_postnovo_2311": {
-  "em": "2026-11-23 13:10",
-  "status": "tentando"
- },
- "s17_postnovo_2511": {
-  "em": "2026-11-25 18:35",
-  "status": "tentando"
- },
- "s17_postnovo_2711": {
-  "em": "2026-11-27 13:10",
-  "status": "publicado"
- },
- "s17_stories_1411": {
-  "em": "2026-11-14 07:22",
-  "status": "publicado"
- },
- "s17_stories_1511": {
-  "em": "2026-11-15 07:21",
-  "status": "publicado"
- },
- "s17_stories_1611": {
-  "em": "2026-11-16 07:23",
-  "status": "publicado"
- },
- "s17_stories_1711": {
-  "em": "2026-11-17 07:21",
-  "status": "publicado"
- },
- "s17_stories_1811": {
-  "em": "2026-11-18 07:21",
-  "status": "publicado"
- },
- "s17_stories_1911": {
-  "em": "2026-11-19 07:03",
-  "status": "publicado"
- },
- "s17_stories_2011": {
-  "em": "2026-11-20 08:18",
-  "status": "publicado"
- },
- "s17_stories_2111": {
-  "em": "2026-11-21 08:18",
-  "status": "publicado"
- },
- "s17_stories_2211": {
-  "em": "2026-11-22 08:18",
-  "status": "publicado"
- },
- "s17_stories_2311": {
-  "em": "2026-11-23 07:21",
-  "status": "publicado"
- },
- "s17_stories_2411": {
-  "em": "2026-11-24 07:21",
-  "status": "publicado"
- },
- "s17_stories_2511": {
-  "em": "2026-11-25 07:20",
-  "status": "publicado"
- },
- "s17_stories_2611": {
-  "em": "2026-11-26 08:18",
-  "status": "publicado"
- },
- "s17_stories_2711": {
-  "em": "2026-11-27 08:19",
-  "status": "publicado"
- },
- "s17_stories_2811": {
-  "em": "2026-11-28 07:21",
-  "status": "publicado"
- },
- "s17_stories_2911": {
-  "em": "2026-11-29 08:18",
-  "status": "publicado"
- },
- "s18_qua28_curto3": {
-  "em": "2026-10-28 20:02",
-  "status": "publicado"
- },
- "s18_qua28_laminaB": {
-  "em": "2026-10-28 13:00",
-  "status": "publicado"
- },
- "s18_qua28_story_reuniao": {
-  "em": "2026-10-28 20:02",
-  "status": "publicado"
- },
- "s18_qui29_humanizado": {
-  "em": "2026-10-29 20:03",
-  "status": "publicado"
- },
- "s18_sab31_laminaD2": {
-  "em": "2026-10-31 13:00",
-  "status": "publicado"
- },
- "s18_sex30_laminaD1": {
-  "em": "2026-10-30 20:02",
-  "status": "publicado"
- },
- "s18_ter27_laminaA": {
-  "em": "2026-10-27 13:03",
-  "status": "publicado"
- },
- "s18_ter27_planta717": {
-  "em": "2026-10-27 20:03",
-  "status": "publicado"
- },
- "s19_qui03_historia05": {
-  "em": "2026-11-10 19:14",
-  "status": "publicado"
- },
- "s19_qui05_historia01": {
-  "em": "2026-11-04 19:30",
-  "status": "publicado"
- },
- "s19_qui12_historia02": {
-  "em": "2026-11-12 19:40",
-  "status": "publicado"
- },
- "s19_qui19_historia03": {
-  "em": "2026-11-11 20:02",
-  "status": "publicado"
- },
- "s19_qui26_historia04": {
-  "em": "2026-11-19 20:03",
-  "status": "publicado"
- },
- "s19_ter03_raiox01": {
-  "em": "2026-11-03 19:16",
-  "status": "publicado"
- },
- "s19_ter10_raiox02": {
-  "em": "2026-11-05 19:38",
-  "status": "publicado"
- },
- "teste_cotovia_2911": {
-  "em": "2026-11-29 11:07",
-  "status": "tentando"
- }
+  "bf_2511": {
+    "em": "2026-11-25 20:02",
+    "status": "publicado"
+  },
+  "bf_2611": {
+    "em": "2026-11-26 20:02",
+    "status": "publicado"
+  },
+  "bf_2711": {
+    "em": "2026-11-27 20:02",
+    "status": "publicado"
+  },
+  "bf_2811": {
+    "em": "2026-11-28 19:43",
+    "status": "publicado"
+  },
+  "cg_20261104": {
+    "em": "2026-11-04 12:51",
+    "status": "falhou"
+  },
+  "cg_20261104_r1211": {
+    "em": "2026-11-12 07:04",
+    "status": "publicado"
+  },
+  "cg_20261105": {
+    "em": "2026-11-05 09:33",
+    "status": "falhou"
+  },
+  "cg_20261106": {
+    "em": "2026-11-06 12:54",
+    "status": "publicado"
+  },
+  "cg_20261109": {
+    "em": "2026-11-09 15:30",
+    "status": "publicado"
+  },
+  "cg_20261110": {
+    "em": "2026-11-10 13:00",
+    "status": "falhou"
+  },
+  "cg_20261110_r1111": {
+    "em": "2026-11-11 12:55",
+    "status": "publicado"
+  },
+  "cg_20261112": {
+    "em": "2026-11-12 07:04",
+    "status": "tentando"
+  },
+  "cg_20261113": {
+    "em": "2026-11-13 07:04",
+    "status": "tentando"
+  },
+  "cg_20261114": {
+    "em": "2026-11-14 07:03",
+    "status": "tentando"
+  },
+  "cg_20261115": {
+    "em": "2026-11-15 07:03",
+    "status": "tentando"
+  },
+  "cg_20261116": {
+    "em": "2026-11-16 07:03",
+    "status": "tentando"
+  },
+  "cg_20261117": {
+    "em": "2026-11-17 07:02",
+    "status": "tentando"
+  },
+  "cg_20261118": {
+    "em": "2026-11-18 07:02",
+    "status": "tentando"
+  },
+  "cg_20261119": {
+    "em": "2026-11-19 07:02",
+    "status": "publicado"
+  },
+  "cg_20261123": {
+    "em": "2026-11-23 07:02",
+    "status": "tentando"
+  },
+  "cg_20261124": {
+    "em": "2026-11-24 07:02",
+    "status": "tentando"
+  },
+  "cg_20261125": {
+    "em": "2026-11-25 07:02",
+    "status": "tentando"
+  },
+  "cg_20261126": {
+    "em": "2026-11-26 12:55",
+    "status": "publicado"
+  },
+  "cg_20261127": {
+    "em": "2026-11-27 08:18",
+    "status": "publicado"
+  },
+  "cg_20261128": {
+    "em": "2026-11-28 07:02",
+    "status": "tentando"
+  },
+  "noticia_2026-10-29_feed": {
+    "em": "2026-10-29 08:17",
+    "status": "publicado"
+  },
+  "noticia_2026-10-29_story": {
+    "em": "2026-10-29 08:17",
+    "status": "publicado"
+  },
+  "noticia_2026-11-02_feed": {
+    "em": "2026-11-02 18:40",
+    "status": "publicado"
+  },
+  "noticia_2026-11-02_story": {
+    "em": "2026-11-02 18:40",
+    "status": "publicado"
+  },
+  "noticia_2026-11-03_feed": {
+    "em": "2026-11-03 19:15",
+    "status": "publicado"
+  },
+  "noticia_2026-11-03_story": {
+    "em": "2026-11-03 19:15",
+    "status": "publicado"
+  },
+  "noticia_2026-11-11_feed": {
+    "em": "2026-11-11 08:17",
+    "status": "publicado"
+  },
+  "noticia_2026-11-11_story": {
+    "em": "2026-11-11 08:17",
+    "status": "publicado"
+  },
+  "noticia_2026-11-12_feed": {
+    "em": "2026-11-12 07:21",
+    "status": "publicado"
+  },
+  "noticia_2026-11-12_story": {
+    "em": "2026-11-12 07:22",
+    "status": "publicado"
+  },
+  "noticia_2026-11-13_feed": {
+    "em": "2026-11-13 07:21",
+    "status": "publicado"
+  },
+  "noticia_2026-11-13_story": {
+    "em": "2026-11-13 07:22",
+    "status": "publicado"
+  },
+  "noticia_2026-11-14_feed": {
+    "em": "2026-11-14 07:21",
+    "status": "publicado"
+  },
+  "noticia_2026-11-14_story": {
+    "em": "2026-11-14 07:22",
+    "status": "publicado"
+  },
+  "noticia_2026-11-16_feed": {
+    "em": "2026-11-16 07:21",
+    "status": "publicado"
+  },
+  "noticia_2026-11-16_story": {
+    "em": "2026-11-16 07:23",
+    "status": "publicado"
+  },
+  "noticia_2026-11-17_feed": {
+    "em": "2026-11-17 07:20",
+    "status": "publicado"
+  },
+  "noticia_2026-11-17_story": {
+    "em": "2026-11-17 07:21",
+    "status": "publicado"
+  },
+  "noticia_2026-11-18_feed": {
+    "em": "2026-11-18 07:20",
+    "status": "publicado"
+  },
+  "noticia_2026-11-18_story": {
+    "em": "2026-11-18 07:21",
+    "status": "publicado"
+  },
+  "noticia_2026-11-19_feed": {
+    "em": "2026-11-19 07:02",
+    "status": "publicado"
+  },
+  "noticia_2026-11-19_story": {
+    "em": "2026-11-19 07:03",
+    "status": "publicado"
+  },
+  "noticia_2026-11-23_feed": {
+    "em": "2026-11-23 07:20",
+    "status": "publicado"
+  },
+  "noticia_2026-11-23_story": {
+    "em": "2026-11-23 07:21",
+    "status": "publicado"
+  },
+  "noticia_2026-11-24_feed": {
+    "em": "2026-11-24 07:20",
+    "status": "publicado"
+  },
+  "noticia_2026-11-24_story": {
+    "em": "2026-11-24 07:21",
+    "status": "publicado"
+  },
+  "noticia_2026-11-26_feed": {
+    "em": "2026-11-26 08:17",
+    "status": "publicado"
+  },
+  "noticia_2026-11-26_story": {
+    "em": "2026-11-26 08:18",
+    "status": "publicado"
+  },
+  "noticia_2026-11-27_feed": {
+    "em": "2026-11-27 08:18",
+    "status": "publicado"
+  },
+  "noticia_2026-11-27_story": {
+    "em": "2026-11-27 08:19",
+    "status": "publicado"
+  },
+  "noticia_2026-11-28_feed": {
+    "em": "2026-11-28 07:20",
+    "status": "publicado"
+  },
+  "noticia_2026-11-28_story": {
+    "em": "2026-11-28 07:21",
+    "status": "publicado"
+  },
+  "noticia_2026-11-29_feed": {
+    "em": "2026-11-29 11:06",
+    "status": "publicado"
+  },
+  "noticia_2026-11-29_story": {
+    "em": "2026-11-29 11:07",
+    "status": "publicado"
+  },
+  "s13_postnovo_0210": {
+    "em": "2026-10-02 18:47",
+    "status": "publicado_manual"
+  },
+  "s13_postnovo_0510": {
+    "em": "2026-10-05 12:51",
+    "status": "publicado_manual"
+  },
+  "s13_postnovo_0710": {
+    "em": "2026-10-07 13:09",
+    "status": "publicado_manual"
+  },
+  "s13_postnovo_0910": {
+    "em": "2026-10-09 12:53",
+    "status": "publicado_manual"
+  },
+  "s13_postnovo_1310": {
+    "em": "2026-10-13 12:54",
+    "status": "publicado_manual"
+  },
+  "s13_postnovo_1510": {
+    "em": "2026-10-15 12:51",
+    "status": "publicado_manual"
+  },
+  "s13_qua07_aluguel": {
+    "em": "2026-10-07 13:08",
+    "status": "publicado_manual"
+  },
+  "s13_qua21_pinheiros": {
+    "em": "2026-10-21 12:51",
+    "status": "publicado_manual"
+  },
+  "s13_qui15_galeria": {
+    "em": "2026-10-15 12:50",
+    "status": "publicado_manual"
+  },
+  "s13_qui22_juros": {
+    "em": "2026-10-22 13:34",
+    "status": "publicado"
+  },
+  "s13_qui29_localizacao": {
+    "em": "2026-10-29 13:01",
+    "status": "publicado"
+  },
+  "s13_seg05_duaspessoas": {
+    "em": "2026-10-05 12:50",
+    "status": "publicado_manual"
+  },
+  "s13_seg19_obra": {
+    "em": "2026-10-19 12:59",
+    "status": "publicado_manual"
+  },
+  "s13_seg26_juros": {
+    "em": "2026-10-26 12:52",
+    "status": "publicado"
+  },
+  "s13_sex02_entrada": {
+    "em": "2026-10-02 18:47",
+    "status": "publicado_manual"
+  },
+  "s13_sex09_pergunta": {
+    "em": "2026-10-09 12:52",
+    "status": "publicado_manual"
+  },
+  "s13_sex23_decorado": {
+    "em": "2026-10-23 12:47",
+    "status": "publicado"
+  },
+  "s13_stories_0210": {
+    "em": "2026-10-02 18:47",
+    "status": "publicado_manual"
+  },
+  "s13_stories_0310": {
+    "em": "2026-10-03 12:48",
+    "status": "publicado_manual"
+  },
+  "s13_stories_0410": {
+    "em": "2026-10-04 11:49",
+    "status": "publicado_manual"
+  },
+  "s13_stories_0510": {
+    "em": "2026-10-05 12:49",
+    "status": "publicado_manual"
+  },
+  "s13_stories_0610": {
+    "em": "2026-10-06 12:49",
+    "status": "publicado_manual"
+  },
+  "s13_stories_0710": {
+    "em": "2026-10-07 13:07",
+    "status": "publicado_manual"
+  },
+  "s13_stories_0810": {
+    "em": "2026-10-08 12:49",
+    "status": "publicado_manual"
+  },
+  "s13_stories_0910": {
+    "em": "2026-10-09 12:48",
+    "status": "parcial_story1_ok_resto_em_s13_stories_0910_resto"
+  },
+  "s13_stories_0910_resto": {
+    "em": "2026-10-09 12:51",
+    "status": "publicado_manual"
+  },
+  "s13_stories_1010": {
+    "em": "2026-10-10 12:48",
+    "status": "publicado_manual"
+  },
+  "s13_stories_1110": {
+    "em": "2026-10-11 12:47",
+    "status": "publicado_manual"
+  },
+  "s13_stories_1210": {
+    "em": "2026-10-12 12:58",
+    "status": "publicado_manual"
+  },
+  "s13_stories_1310": {
+    "em": "2026-10-13 12:49",
+    "status": "publicado_manual"
+  },
+  "s13_stories_1410": {
+    "em": "2026-10-14 12:48",
+    "status": "publicado_manual"
+  },
+  "s13_stories_1510": {
+    "em": "2026-10-15 12:49",
+    "status": "publicado_manual"
+  },
+  "s13_stories_1610": {
+    "em": "2026-10-16 12:49",
+    "status": "publicado_manual"
+  },
+  "s13_stories_1710": {
+    "em": "2026-10-17 11:09",
+    "status": "publicado_manual"
+  },
+  "s13_stories_1810": {
+    "em": "2026-10-18 12:47",
+    "status": "publicado"
+  },
+  "s13_stories_1910": {
+    "em": "2026-10-19 12:58",
+    "status": "publicado_manual"
+  },
+  "s13_stories_2010": {
+    "em": "2026-10-20 12:51",
+    "status": "publicado_manual"
+  },
+  "s13_stories_2110": {
+    "em": "2026-10-21 12:50",
+    "status": "publicado_manual"
+  },
+  "s13_stories_2210": {
+    "em": "2026-10-22 12:56",
+    "status": "publicado_manual"
+  },
+  "s13_stories_2310": {
+    "em": "2026-10-23 09:34",
+    "status": "publicado"
+  },
+  "s13_stories_2410": {
+    "em": "2026-10-24 09:34",
+    "status": "publicado"
+  },
+  "s13_stories_2510": {
+    "em": "2026-10-25 09:34",
+    "status": "publicado"
+  },
+  "s13_stories_2610": {
+    "em": "2026-10-26 09:34",
+    "status": "publicado"
+  },
+  "s13_stories_2710": {
+    "em": "2026-10-27 09:34",
+    "status": "publicado"
+  },
+  "s13_stories_2810": {
+    "em": "2026-10-28 09:34",
+    "status": "publicado"
+  },
+  "s13_stories_2910": {
+    "em": "2026-10-29 09:34",
+    "status": "publicado"
+  },
+  "s13_stories_galeria_1510": {
+    "em": "2026-10-15 20:37",
+    "status": "publicado"
+  },
+  "s13_ter13_achadinho": {
+    "em": "2026-10-13 12:51",
+    "status": "publicado_manual"
+  },
+  "s13_ter27_itaim": {
+    "em": "2026-10-27 12:49",
+    "status": "publicado"
+  },
+  "s14_qua04_planta_reel": {
+    "em": "2026-11-04 13:02",
+    "status": "publicado"
+  },
+  "s14_qua28_ganho_ep": {
+    "em": "2026-10-28 12:55",
+    "status": "publicado"
+  },
+  "s14_seg02_roi_carrossel": {
+    "em": "2026-11-27 13:01",
+    "status": "publicado"
+  },
+  "s14_sex30_roi_reel": {
+    "em": "2026-10-30 13:02",
+    "status": "publicado"
+  },
+  "s15_ganho_caiubi_r1711": {
+    "em": "2026-11-17 20:03",
+    "status": "publicado"
+  },
+  "s15_postnovo_0211": {
+    "em": "2026-11-02 13:10",
+    "status": "publicado"
+  },
+  "s15_postnovo_0411": {
+    "em": "2026-11-04 13:10",
+    "status": "publicado"
+  },
+  "s15_postnovo_0911": {
+    "em": "2026-11-09 13:10",
+    "status": "publicado"
+  },
+  "s15_postnovo_1111": {
+    "em": "2026-11-11 13:10",
+    "status": "publicado"
+  },
+  "s15_postnovo_1311": {
+    "em": "2026-11-13 13:10",
+    "status": "tentando"
+  },
+  "s15_postnovo_1910": {
+    "em": "2026-10-19 15:41",
+    "status": "publicado"
+  },
+  "s15_postnovo_2110": {
+    "em": "2026-10-21 14:05",
+    "status": "publicado"
+  },
+  "s15_postnovo_2210": {
+    "em": "2026-10-22 13:34",
+    "status": "publicado"
+  },
+  "s15_postnovo_2310": {
+    "em": "2026-10-23 12:47",
+    "status": "publicado"
+  },
+  "s15_postnovo_2610": {
+    "em": "2026-10-26 12:52",
+    "status": "publicado"
+  },
+  "s15_postnovo_2710": {
+    "em": "2026-10-27 12:49",
+    "status": "publicado"
+  },
+  "s15_postnovo_2910": {
+    "em": "2026-10-29 13:10",
+    "status": "publicado"
+  },
+  "s15_postnovo_3010": {
+    "em": "2026-10-30 13:10",
+    "status": "publicado"
+  },
+  "s15_qua11_fluxo_padrao": {
+    "em": "2026-11-11 13:01",
+    "status": "publicado"
+  },
+  "s15_seg09_alavancagem": {
+    "em": "2026-11-20 13:01",
+    "status": "publicado"
+  },
+  "s15_sex06_ganho_caiubi": {
+    "em": "2026-11-06 13:01",
+    "status": "falhou"
+  },
+  "s15_sex13_ciclo": {
+    "em": "2026-11-25 18:35",
+    "status": "publicado"
+  },
+  "s15_stories_0111": {
+    "em": "2026-11-01 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_0211": {
+    "em": "2026-11-02 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_0311": {
+    "em": "2026-11-03 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_0411": {
+    "em": "2026-11-04 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_0511": {
+    "em": "2026-11-05 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_0611": {
+    "em": "2026-11-06 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_0711": {
+    "em": "2026-11-07 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_0811": {
+    "em": "2026-11-08 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_0911": {
+    "em": "2026-11-09 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_1011": {
+    "em": "2026-11-10 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_1111": {
+    "em": "2026-11-11 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_1211": {
+    "em": "2026-11-12 07:22",
+    "status": "publicado"
+  },
+  "s15_stories_1311": {
+    "em": "2026-11-13 07:21",
+    "status": "publicado"
+  },
+  "s15_stories_3010": {
+    "em": "2026-10-30 09:34",
+    "status": "publicado"
+  },
+  "s15_stories_3110": {
+    "em": "2026-10-31 09:34",
+    "status": "publicado"
+  },
+  "s16_postnovo_0611": {
+    "em": "2026-11-06 13:10",
+    "status": "publicado"
+  },
+  "s16_postnovo_1611": {
+    "em": "2026-11-16 13:10",
+    "status": "publicado"
+  },
+  "s16_postnovo_2810": {
+    "em": "2026-10-28 12:56",
+    "status": "publicado"
+  },
+  "s16_qua18_juros_renda": {
+    "em": "2026-11-02 13:01",
+    "status": "publicado"
+  },
+  "s16_seg16_ciclo": {
+    "em": "2026-11-09 13:01",
+    "status": "publicado"
+  },
+  "s16_seg16_ganho_cotovia": {
+    "em": "2026-11-16 13:01",
+    "status": "publicado"
+  },
+  "s16_seg23_roi_placar": {
+    "em": "2026-11-13 13:01",
+    "status": "publicado"
+  },
+  "s16_sex20_juros_4": {
+    "em": "2026-11-18 13:01",
+    "status": "publicado"
+  },
+  "s16_sex27_ate_chave": {
+    "em": "2026-11-23 13:00",
+    "status": "tentando"
+  },
+  "s17_postnovo_1811": {
+    "em": "2026-11-18 13:10",
+    "status": "publicado"
+  },
+  "s17_postnovo_2011": {
+    "em": "2026-11-20 13:10",
+    "status": "publicado"
+  },
+  "s17_postnovo_2311": {
+    "em": "2026-11-23 13:10",
+    "status": "tentando"
+  },
+  "s17_postnovo_2511": {
+    "em": "2026-11-25 18:35",
+    "status": "tentando"
+  },
+  "s17_postnovo_2711": {
+    "em": "2026-11-27 13:10",
+    "status": "publicado"
+  },
+  "s17_stories_1411": {
+    "em": "2026-11-14 07:22",
+    "status": "publicado"
+  },
+  "s17_stories_1511": {
+    "em": "2026-11-15 07:21",
+    "status": "publicado"
+  },
+  "s17_stories_1611": {
+    "em": "2026-11-16 07:23",
+    "status": "publicado"
+  },
+  "s17_stories_1711": {
+    "em": "2026-11-17 07:21",
+    "status": "publicado"
+  },
+  "s17_stories_1811": {
+    "em": "2026-11-18 07:21",
+    "status": "publicado"
+  },
+  "s17_stories_1911": {
+    "em": "2026-11-19 07:03",
+    "status": "publicado"
+  },
+  "s17_stories_2011": {
+    "em": "2026-11-20 08:18",
+    "status": "publicado"
+  },
+  "s17_stories_2111": {
+    "em": "2026-11-21 08:18",
+    "status": "publicado"
+  },
+  "s17_stories_2211": {
+    "em": "2026-11-22 08:18",
+    "status": "publicado"
+  },
+  "s17_stories_2311": {
+    "em": "2026-11-23 07:21",
+    "status": "publicado"
+  },
+  "s17_stories_2411": {
+    "em": "2026-11-24 07:21",
+    "status": "publicado"
+  },
+  "s17_stories_2511": {
+    "em": "2026-11-25 07:20",
+    "status": "publicado"
+  },
+  "s17_stories_2611": {
+    "em": "2026-11-26 08:18",
+    "status": "publicado"
+  },
+  "s17_stories_2711": {
+    "em": "2026-11-27 08:19",
+    "status": "publicado"
+  },
+  "s17_stories_2811": {
+    "em": "2026-11-28 07:21",
+    "status": "publicado"
+  },
+  "s17_stories_2911": {
+    "em": "2026-11-29 08:18",
+    "status": "publicado"
+  },
+  "s18_qua28_curto3": {
+    "em": "2026-10-28 20:02",
+    "status": "publicado"
+  },
+  "s18_qua28_laminaB": {
+    "em": "2026-10-28 13:00",
+    "status": "publicado"
+  },
+  "s18_qua28_story_reuniao": {
+    "em": "2026-10-28 20:02",
+    "status": "publicado"
+  },
+  "s18_qui29_humanizado": {
+    "em": "2026-10-29 20:03",
+    "status": "publicado"
+  },
+  "s18_sab31_laminaD2": {
+    "em": "2026-10-31 13:00",
+    "status": "publicado"
+  },
+  "s18_sex30_laminaD1": {
+    "em": "2026-10-30 20:02",
+    "status": "publicado"
+  },
+  "s18_ter27_laminaA": {
+    "em": "2026-10-27 13:03",
+    "status": "publicado"
+  },
+  "s18_ter27_planta717": {
+    "em": "2026-10-27 20:03",
+    "status": "publicado"
+  },
+  "s19_qui03_historia05": {
+    "em": "2026-11-10 19:14",
+    "status": "publicado"
+  },
+  "s19_qui05_historia01": {
+    "em": "2026-11-04 19:30",
+    "status": "publicado"
+  },
+  "s19_qui12_historia02": {
+    "em": "2026-11-12 19:40",
+    "status": "publicado"
+  },
+  "s19_qui19_historia03": {
+    "em": "2026-11-11 20:02",
+    "status": "publicado"
+  },
+  "s19_qui26_historia04": {
+    "em": "2026-11-19 20:03",
+    "status": "publicado"
+  },
+  "s19_ter03_raiox01": {
+    "em": "2026-11-03 19:16",
+    "status": "publicado"
+  },
+  "s19_ter10_raiox02": {
+    "em": "2026-11-05 19:38",
+    "status": "publicado"
+  }
 }

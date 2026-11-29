@@ -42,7 +42,8 @@ class IGError(Exception):
 
 def _post(path, data):
     data = {**data, "access_token": TOKEN}
-    r = requests.post(f"{GRAPH_BASE}/{path}", data=data, timeout=90)
+    url = path if path.startswith("http") else f"{GRAPH_BASE}/{path}"
+    r = requests.post(url, data=data, timeout=90)
     j = r.json()
     if "error" in j:
         raise IGError(j["error"].get("message", str(j["error"])))
@@ -142,7 +143,11 @@ def publicar_slot(nome, dry_run=False):
             # Reel de teste: aparece so pra quem NAO segue; Rosana decide no app se vira Reel normal
             dados["trial_params"] = json.dumps({"graduation_strategy": slot.get("graduacao", "MANUAL")})
             log("  Reel de TESTE (so nao-seguidores)")
-        cid = _post(f"{IG_USER_ID}/media", dados)["id"]
+        caminho = f"{IG_USER_ID}/media"
+        if slot.get("teste"):
+            # trial reels so existem na API a partir de dez/2025 (v21 recusa)
+            caminho = GRAPH_BASE.rsplit("/", 1)[0] + "/v24.0/" + caminho
+        cid = _post(caminho, dados)["id"]
         _esperar_video(cid)
         if dry_run:
             log(f"[DRY-RUN] reel montado, NAO publicado. container={cid}")
