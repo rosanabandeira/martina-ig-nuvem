@@ -2620,6 +2620,22 @@
       "arquivos": [
         "s20/leva5/stories/postnovo_17-12.jpg"
       ]
+    },
+    "noticia_2026-11-29_feed": {
+      "tipo": "feed",
+      "quando": "2026-11-29 10:10 (SP)",
+      "legenda": "O dólar caiu 7,07% na semana encerrada em 27/11/2026, fechando a R$ 5,52, enquanto o Ibovespa subiu 6,13% no mesmo período. Movimentos assim mostram como o mercado financeiro pode mudar de direção em poucos dias.\n\nQuem investe em imóvel bem localizado não depende dessas variações para construir patrimônio — é um ativo que segue a sua própria história, independente do humor do mercado naquele dia. É o caso do Nex One Cotovia, em Moema, numa região que vive sua própria transformação com a ampliação do Aeroporto de Congonhas e a proximidade do metrô Eucaliptos.\n\nQuer entender por onde começar? Comenta AGENDA que eu te mando o link para um bate-papo de 30 minutos.\n\nFonte: mistobrasil.com, 27/11/2026.",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-11-29/feed.jpg"
+      ]
+    },
+    "noticia_2026-11-29_story": {
+      "tipo": "story",
+      "quando": "2026-11-29 10:11 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-11-29/story.jpg"
+      ]
     }
   }
 }
