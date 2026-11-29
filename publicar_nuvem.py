@@ -137,8 +137,12 @@ def publicar_slot(nome, dry_run=False):
     _conferir_midia_no_ar(urls)
 
     if tipo == "reel":
-        cid = _post(f"{IG_USER_ID}/media",
-                    {"video_url": urls[0], "media_type": "REELS", "caption": legenda})["id"]
+        dados = {"video_url": urls[0], "media_type": "REELS", "caption": legenda}
+        if slot.get("teste"):
+            # Reel de teste: aparece so pra quem NAO segue; Rosana decide no app se vira Reel normal
+            dados["trial_params"] = json.dumps({"graduation_strategy": slot.get("graduacao", "MANUAL")})
+            log("  Reel de TESTE (so nao-seguidores)")
+        cid = _post(f"{IG_USER_ID}/media", dados)["id"]
         _esperar_video(cid)
         if dry_run:
             log(f"[DRY-RUN] reel montado, NAO publicado. container={cid}")
