@@ -2636,6 +2636,15 @@
       "arquivos": [
         "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-11-29/story.jpg"
       ]
+    },
+    "teste_cotovia_2911": {
+      "tipo": "reel",
+      "quando": "2026-11-29 11:02 (SP)",
+      "legenda": "Moema, a 2 minutos do metrô Eucaliptos e pertinho de Congonhas — o aeroporto que deve passar de 24 para 29 milhões de passageiros por ano. ✈️\n\nMais gente chegando a trabalho = mais gente procurando onde ficar. É aí que um apê bem localizado vira renda todo mês.\n\n📍 Nex One Cotovia | Arapanés\n• Studios, 1 e 2 dormitórios\n• Lazer completo com piscina no rooftop\n• Entrega prevista: agosto/2029\n\nQuer ver a simulação com os valores da tabela de hoje? Me chama no WhatsApp do link da bio.\n\nMartina Corretora\n\n#moema #imovelparainvestir #apartamentosp #congonhas #investimentoimobiliario",
+      "arquivos": [
+        "esteira/teste-2026-11-29/teste_cotovia_2911_cotovia_reel.mp4"
+      ],
+      "teste": true
     }
   }
 }
