@@ -2661,6 +2661,14 @@
    "arquivos": [
     "criativos_gerentes/20261130_PracaPerdizes_revenda_oportunidade_story.jpg"
    ]
+  },
+  "cg_20261201": {
+   "tipo": "story",
+   "quando": "2026-12-01 07:00 (SP)",
+   "legenda": "",
+   "arquivos": [
+    "criativos_gerentes/20261201_UrbyPaulista_R2V_entrega2028_story.jpg"
+   ]
   }
  }
 }
