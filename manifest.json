@@ -2781,6 +2781,14 @@
    "arquivos": [
     "criativos_gerentes/20261209_UrbyPaulista_R2V_entrega2028_story.jpg"
    ]
+  },
+  "cg_20261210": {
+   "tipo": "story",
+   "quando": "2026-12-10 07:00 (SP)",
+   "legenda": "",
+   "arquivos": [
+    "criativos_gerentes/20261210_NexOneJurupis_decorado_tour.mp4"
+   ]
   }
  }
 }
