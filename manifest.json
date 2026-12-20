@@ -2932,6 +2932,38 @@
     "s21_storytelling/roteiro3/slide_5.jpg",
     "s21_storytelling/roteiro3/slide_6.jpg"
    ]
+  },
+  "cg_20261220_2": {
+   "tipo": "story",
+   "quando": "2026-12-20 10:00 (SP)",
+   "legenda": "",
+   "arquivos": [
+    "criativos_gerentes/20261220_2_NexOneJapaoLiberdade_unidade811_studio_story.jpg"
+   ]
+  },
+  "cg_20261220_3": {
+   "tipo": "story",
+   "quando": "2026-12-20 13:00 (SP)",
+   "legenda": "",
+   "arquivos": [
+    "criativos_gerentes/20261220_3_PracaPerdizes_revenda_oportunidade_story.jpg"
+   ]
+  },
+  "cg_20261220_4": {
+   "tipo": "story",
+   "quando": "2026-12-20 16:00 (SP)",
+   "legenda": "",
+   "arquivos": [
+    "criativos_gerentes/20261220_4_Perdizes_R2V_oportunidade.mp4"
+   ]
+  },
+  "cg_20261220_5": {
+   "tipo": "story",
+   "quando": "2026-12-20 19:00 (SP)",
+   "legenda": "",
+   "arquivos": [
+    "criativos_gerentes/20261220_5_NexOneBelaCintra_investimento_estudio_story.jpg"
+   ]
   }
  }
 }
