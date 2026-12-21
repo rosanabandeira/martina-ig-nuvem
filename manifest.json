@@ -3466,6 +3466,396 @@
       "arquivos": [
         "esteira/2026-12_45dias/d45_0204_arvore_b_arvore_b.mp4"
       ]
+    },
+    "st45_1222_metragem": {
+      "tipo": "story",
+      "quando": "2026-12-22 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_1222_metragem_metragem_1_st.jpg"
+      ]
+    },
+    "st45_1223_entrada": {
+      "tipo": "story",
+      "quando": "2026-12-23 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_1223_entrada_entrada_1_st.jpg"
+      ]
+    },
+    "st45_1224_carta": {
+      "tipo": "story",
+      "quando": "2026-12-24 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_1224_carta_carta_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1224_carta_carta_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1224_carta_carta_3_st.jpg"
+      ]
+    },
+    "st45_1225_martinelli": {
+      "tipo": "story",
+      "quando": "2026-12-25 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_1225_martinelli_martinelli_1_st.jpg"
+      ]
+    },
+    "st45_1226_reel_paga": {
+      "tipo": "story",
+      "quando": "2026-12-26 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_1226_reel_paga_reel_paga.mp4"
+      ]
+    },
+    "st45_1227_one_carrossel": {
+      "tipo": "story",
+      "quando": "2026-12-27 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_1227_one_carrossel_one_carrossel_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1227_one_carrossel_one_carrossel_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1227_one_carrossel_one_carrossel_3_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1227_one_carrossel_one_carrossel_4_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1227_one_carrossel_one_carrossel_5_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1227_one_carrossel_one_carrossel_6_st.jpg"
+      ]
+    },
+    "st45_1228_menin": {
+      "tipo": "story",
+      "quando": "2026-12-28 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_1228_menin_menin_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1228_menin_menin_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1228_menin_menin_3_st.jpg"
+      ]
+    },
+    "st45_1229_servico": {
+      "tipo": "story",
+      "quando": "2026-12-29 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_1229_servico_servico_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1229_servico_servico_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1229_servico_servico_3_st.jpg",
+        "esteira/2026-12_45dias_st/st45_1229_servico_servico_4_st.jpg"
+      ]
+    },
+    "st45_1230_demanda": {
+      "tipo": "story",
+      "quando": "2026-12-30 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_1230_demanda_demanda_1_st.jpg"
+      ]
+    },
+    "st45_1231_polaroid": {
+      "tipo": "story",
+      "quando": "2026-12-31 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_1231_polaroid_polaroid.mp4"
+      ]
+    },
+    "st45_0101_espelho": {
+      "tipo": "story",
+      "quando": "2027-01-01 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0101_espelho_espelho_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0101_espelho_espelho_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0101_espelho_espelho_3_st.jpg"
+      ]
+    },
+    "st45_0102_localizacao": {
+      "tipo": "story",
+      "quando": "2027-01-02 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0102_localizacao_localizacao_1_st.jpg"
+      ]
+    },
+    "st45_0103_copan": {
+      "tipo": "story",
+      "quando": "2027-01-03 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0103_copan_copan_1_st.jpg"
+      ]
+    },
+    "st45_0104_guarda_a": {
+      "tipo": "story",
+      "quando": "2027-01-04 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0104_guarda_a_guarda_a_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0104_guarda_a_guarda_a_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0104_guarda_a_guarda_a_3_st.jpg"
+      ]
+    },
+    "st45_0105_quadrinhos": {
+      "tipo": "story",
+      "quando": "2027-01-05 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0105_quadrinhos_quadrinhos_1_st.jpg"
+      ]
+    },
+    "st45_0106_samzell": {
+      "tipo": "story",
+      "quando": "2027-01-06 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0106_samzell_samzell_1_st.jpg"
+      ]
+    },
+    "st45_0107_one_cotovia": {
+      "tipo": "story",
+      "quando": "2027-01-07 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0107_one_cotovia_one_cotovia_1_st.jpg"
+      ]
+    },
+    "st45_0109_reel_render": {
+      "tipo": "story",
+      "quando": "2027-01-09 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0109_reel_render_reel_render.mp4"
+      ]
+    },
+    "st45_0110_nigri": {
+      "tipo": "story",
+      "quando": "2027-01-10 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0110_nigri_nigri.mp4"
+      ]
+    },
+    "st45_0111_teto": {
+      "tipo": "story",
+      "quando": "2027-01-11 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0111_teto_teto_1_st.jpg"
+      ]
+    },
+    "st45_0112_salario": {
+      "tipo": "story",
+      "quando": "2027-01-12 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0112_salario_salario_1_st.jpg"
+      ]
+    },
+    "st45_0113_gelo_a": {
+      "tipo": "story",
+      "quando": "2027-01-13 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0113_gelo_a_gelo_a.mp4"
+      ]
+    },
+    "st45_0114_desconto": {
+      "tipo": "story",
+      "quando": "2027-01-14 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0114_desconto_desconto_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0114_desconto_desconto_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0114_desconto_desconto_3_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0114_desconto_desconto_4_st.jpg"
+      ]
+    },
+    "st45_0115_jereissati": {
+      "tipo": "story",
+      "quando": "2027-01-15 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0115_jereissati_jereissati_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0115_jereissati_jereissati_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0115_jereissati_jereissati_3_st.jpg"
+      ]
+    },
+    "st45_0116_aluguelpaga": {
+      "tipo": "story",
+      "quando": "2027-01-16 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0116_aluguelpaga_aluguelpaga_1_st.jpg"
+      ]
+    },
+    "st45_0117_ppp": {
+      "tipo": "story",
+      "quando": "2027-01-17 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0117_ppp_ppp_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0117_ppp_ppp_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0117_ppp_ppp_3_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0117_ppp_ppp_4_st.jpg"
+      ]
+    },
+    "st45_0118_academia_a": {
+      "tipo": "story",
+      "quando": "2027-01-18 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0118_academia_a_academia_a_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0118_academia_a_academia_a_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0118_academia_a_academia_a_3_st.jpg"
+      ]
+    },
+    "st45_0119_umahora": {
+      "tipo": "story",
+      "quando": "2027-01-19 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0119_umahora_umahora_1_st.jpg"
+      ]
+    },
+    "st45_0120_bren": {
+      "tipo": "story",
+      "quando": "2027-01-20 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0120_bren_bren_1_st.jpg"
+      ]
+    },
+    "st45_0121_one_reel": {
+      "tipo": "story",
+      "quando": "2027-01-21 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0121_one_reel_one_reel.mp4"
+      ]
+    },
+    "st45_0122_smartwatch": {
+      "tipo": "story",
+      "quando": "2027-01-22 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0122_smartwatch_smartwatch.mp4"
+      ]
+    },
+    "st45_0123_arvore_a": {
+      "tipo": "story",
+      "quando": "2027-01-23 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0123_arvore_a_arvore_a.mp4"
+      ]
+    },
+    "st45_0124_senior": {
+      "tipo": "story",
+      "quando": "2027-01-24 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0124_senior_senior_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0124_senior_senior_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0124_senior_senior_3_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0124_senior_senior_4_st.jpg"
+      ]
+    },
+    "st45_0125_mathias": {
+      "tipo": "story",
+      "quando": "2027-01-25 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0125_mathias_mathias.mp4"
+      ]
+    },
+    "st45_0126_captura": {
+      "tipo": "story",
+      "quando": "2027-01-26 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0126_captura_captura_1_st.jpg"
+      ]
+    },
+    "st45_0127_guarda_b": {
+      "tipo": "story",
+      "quando": "2027-01-27 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0127_guarda_b_guarda_b_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0127_guarda_b_guarda_b_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0127_guarda_b_guarda_b_3_st.jpg"
+      ]
+    },
+    "st45_0128_aniversario": {
+      "tipo": "story",
+      "quando": "2027-01-28 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0128_aniversario_aniversario_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0128_aniversario_aniversario_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0128_aniversario_aniversario_3_st.jpg"
+      ]
+    },
+    "st45_0129_academia_b": {
+      "tipo": "story",
+      "quando": "2027-01-29 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0129_academia_b_academia_b_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0129_academia_b_academia_b_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0129_academia_b_academia_b_3_st.jpg"
+      ]
+    },
+    "st45_0130_longo": {
+      "tipo": "story",
+      "quando": "2027-01-30 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0130_longo_longo_1_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0130_longo_longo_2_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0130_longo_longo_3_st.jpg",
+        "esteira/2026-12_45dias_st/st45_0130_longo_longo_4_st.jpg"
+      ]
+    },
+    "st45_0131_elie": {
+      "tipo": "story",
+      "quando": "2027-01-31 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0131_elie_elie_1_st.jpg"
+      ]
+    },
+    "st45_0201_one_academia": {
+      "tipo": "story",
+      "quando": "2027-02-01 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0201_one_academia_one_academia_1_st.jpg"
+      ]
+    },
+    "st45_0202_gelo_b": {
+      "tipo": "story",
+      "quando": "2027-02-02 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0202_gelo_b_gelo_b.mp4"
+      ]
+    },
+    "st45_0203_capsulat": {
+      "tipo": "story",
+      "quando": "2027-02-03 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0203_capsulat_capsulat.mp4"
+      ]
+    },
+    "st45_0204_arvore_b": {
+      "tipo": "story",
+      "quando": "2027-02-04 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2026-12_45dias_st/st45_0204_arvore_b_arvore_b.mp4"
+      ]
     }
   }
 }
