@@ -1,0 +1,33 @@
+name: YouTube (espelho do Instagram)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 11,16,19 * * *"   # 08:17, 13:17 e 16:17 SP
+permissions:
+  contents: write
+concurrency:
+  group: youtube-espelho
+  cancel-in-progress: false
+jobs:
+  espelhar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - run: pip install google-api-python-client google-auth google-auth-oauthlib
+      - name: Publicar no YouTube
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+          TZ: America/Sao_Paulo
+        run: python youtube_nuvem.py
+      - name: Guardar o que ja foi publicado
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add youtube_publicados.json
+          [ -f youtube_nuvem_ativa.txt ] && git add youtube_nuvem_ativa.txt
+          git diff --cached --quiet || (git commit -q -m "YouTube: publicados" && git pull -q --rebase && git push -q)
