@@ -3060,6 +3060,22 @@
       "arquivos": [
         "esteira/2026-12-21/corte08_quando_juro_cair_08_leopoldo_reel_vertical_martina_FINAL.mp4"
       ]
+    },
+    "noticia_2026-12-21_feed": {
+      "tipo": "feed",
+      "quando": "2026-12-21 07:00 (SP)",
+      "legenda": "O Conselho Curador do FGTS aprovou, em 17/12/2026, a redução dos juros do Minha Casa, Minha Vida: na Faixa 4, de 10% para 9% ao ano para cotistas, e na Faixa 3, de 7,66% para 7% ao ano. O teto dos imóveis nas Faixas 1 e 2 também subiu.\n\nCrédito mais barato é sinal de um mercado que segue girando — e de que o financiamento continua sendo caminho real para quem quer construir patrimônio, mesmo fora do programa.\n\nSe você já pensa num investimento em Moema, no Nex One Cotovia, da Arapanés, saber que o crédito habitacional está mais acessível ajuda a planejar o momento certo de entrar.\n\nQuer entender por onde começar? Comenta AGENDA que eu te mando o link para um bate-papo de 30 minutos.\n\nFonte: Conselho Curador do FGTS / Ministério das Cidades, 17/12/2026.",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-12-21/feed.jpg"
+      ]
+    },
+    "noticia_2026-12-21_story": {
+      "tipo": "story",
+      "quando": "2026-12-21 07:01 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-12-21/story.jpg"
+      ]
     }
   }
 }
