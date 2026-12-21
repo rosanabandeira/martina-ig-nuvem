@@ -4252,6 +4252,402 @@
       "arquivos": [
         "esteira/2027-02_extra/d45_0320_nex_reel_moema_nex_reel_moema.mp4"
       ]
+    },
+    "st45_0108_capsula_one": {
+      "tipo": "story",
+      "quando": "2027-01-08 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0108_capsula_one_capsula_one_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0108_capsula_one_capsula_one_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0108_capsula_one_capsula_one_3_st.jpg",
+        "esteira/2027-02_extra_st/st45_0108_capsula_one_capsula_one_4_st.jpg"
+      ]
+    },
+    "st45_0205_diversificar": {
+      "tipo": "story",
+      "quando": "2027-02-05 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0205_diversificar_diversificar_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0205_diversificar_diversificar_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0205_diversificar_diversificar_3_st.jpg"
+      ]
+    },
+    "st45_0206_recibo": {
+      "tipo": "story",
+      "quando": "2027-02-06 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0206_recibo_recibo_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0206_recibo_recibo_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0206_recibo_recibo_3_st.jpg"
+      ]
+    },
+    "st45_0207_ciclo": {
+      "tipo": "story",
+      "quando": "2027-02-07 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0207_ciclo_ciclo_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0207_ciclo_ciclo_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0207_ciclo_ciclo_3_st.jpg"
+      ]
+    },
+    "st45_0208_oportunidade": {
+      "tipo": "story",
+      "quando": "2027-02-08 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0208_oportunidade_oportunidade_1_st.jpg"
+      ]
+    },
+    "st45_0209_endereco": {
+      "tipo": "story",
+      "quando": "2027-02-09 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0209_endereco_endereco_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0209_endereco_endereco_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0209_endereco_endereco_3_st.jpg"
+      ]
+    },
+    "st45_0210_tese_moema": {
+      "tipo": "story",
+      "quando": "2027-02-10 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0210_tese_moema_tese_moema_1_st.jpg"
+      ]
+    },
+    "st45_0211_compactos": {
+      "tipo": "story",
+      "quando": "2027-02-11 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0211_compactos_compactos_1_st.jpg"
+      ]
+    },
+    "st45_0212_constancia": {
+      "tipo": "story",
+      "quando": "2027-02-12 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0212_constancia_constancia_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0212_constancia_constancia_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0212_constancia_constancia_3_st.jpg"
+      ]
+    },
+    "st45_0213_demografia": {
+      "tipo": "story",
+      "quando": "2027-02-13 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0213_demografia_demografia_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0213_demografia_demografia_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0213_demografia_demografia_3_st.jpg",
+        "esteira/2027-02_extra_st/st45_0213_demografia_demografia_4_st.jpg"
+      ]
+    },
+    "st45_0214_controle": {
+      "tipo": "story",
+      "quando": "2027-02-14 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0214_controle_controle_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0214_controle_controle_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0214_controle_controle_3_st.jpg"
+      ]
+    },
+    "st45_0215_tese_consolacao": {
+      "tipo": "story",
+      "quando": "2027-02-15 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0215_tese_consolacao_tese_consolacao_1_st.jpg"
+      ]
+    },
+    "st45_0216_objetivo": {
+      "tipo": "story",
+      "quando": "2027-02-16 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0216_objetivo_objetivo_1_st.jpg"
+      ]
+    },
+    "st45_0217_tese_pinheiros": {
+      "tipo": "story",
+      "quando": "2027-02-17 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0217_tese_pinheiros_tese_pinheiros_1_st.jpg"
+      ]
+    },
+    "st45_0218_metodo": {
+      "tipo": "story",
+      "quando": "2027-02-18 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0218_metodo_metodo_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0218_metodo_metodo_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0218_metodo_metodo_3_st.jpg"
+      ]
+    },
+    "st45_0219_reel_pinheiros": {
+      "tipo": "story",
+      "quando": "2027-02-19 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0219_reel_pinheiros_reel_pinheiros.mp4"
+      ]
+    },
+    "st45_0220_um_depois_outro": {
+      "tipo": "story",
+      "quando": "2027-02-20 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0220_um_depois_outro_um_depois_outro_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0220_um_depois_outro_um_depois_outro_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0220_um_depois_outro_um_depois_outro_3_st.jpg"
+      ]
+    },
+    "st45_0221_barbara": {
+      "tipo": "story",
+      "quando": "2027-02-21 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0221_barbara_barbara_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0221_barbara_barbara_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0221_barbara_barbara_3_st.jpg"
+      ]
+    },
+    "st45_0222_tese_klabin": {
+      "tipo": "story",
+      "quando": "2027-02-22 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0222_tese_klabin_tese_klabin_1_st.jpg"
+      ]
+    },
+    "st45_0223_reel_consolacao": {
+      "tipo": "story",
+      "quando": "2027-02-23 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0223_reel_consolacao_reel_consolacao.mp4"
+      ]
+    },
+    "st45_0224_nex_piscina": {
+      "tipo": "story",
+      "quando": "2027-02-24 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0224_nex_piscina_nex_piscina_1_st.jpg"
+      ]
+    },
+    "st45_0225_operacao": {
+      "tipo": "story",
+      "quando": "2027-02-25 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0225_operacao_operacao_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0225_operacao_operacao_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0225_operacao_operacao_3_st.jpg",
+        "esteira/2027-02_extra_st/st45_0225_operacao_operacao_4_st.jpg"
+      ]
+    },
+    "st45_0226_tese_saude": {
+      "tipo": "story",
+      "quando": "2027-02-26 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0226_tese_saude_tese_saude_1_st.jpg"
+      ]
+    },
+    "st45_0227_reel_klabin": {
+      "tipo": "story",
+      "quando": "2027-02-27 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0227_reel_klabin_reel_klabin.mp4"
+      ]
+    },
+    "st45_0228_vitrine_a": {
+      "tipo": "story",
+      "quando": "2027-02-28 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0228_vitrine_a_vitrine_a_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0228_vitrine_a_vitrine_a_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0228_vitrine_a_vitrine_a_3_st.jpg"
+      ]
+    },
+    "st45_0301_reel_consolacao2": {
+      "tipo": "story",
+      "quando": "2027-03-01 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0301_reel_consolacao2_reel_consolacao2.mp4"
+      ]
+    },
+    "st45_0302_nex_studio": {
+      "tipo": "story",
+      "quando": "2027-03-02 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0302_nex_studio_nex_studio_1_st.jpg"
+      ]
+    },
+    "st45_0303_reel_clementino": {
+      "tipo": "story",
+      "quando": "2027-03-03 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0303_reel_clementino_reel_clementino.mp4"
+      ]
+    },
+    "st45_0304_vitrine_b": {
+      "tipo": "story",
+      "quando": "2027-03-04 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0304_vitrine_b_vitrine_b_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0304_vitrine_b_vitrine_b_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0304_vitrine_b_vitrine_b_3_st.jpg"
+      ]
+    },
+    "st45_0305_reel_moema": {
+      "tipo": "story",
+      "quando": "2027-03-05 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0305_reel_moema_reel_moema.mp4"
+      ]
+    },
+    "st45_0306_vacancia": {
+      "tipo": "story",
+      "quando": "2027-03-06 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0306_vacancia_vacancia_1_st.jpg"
+      ]
+    },
+    "st45_0307_reel_moema2": {
+      "tipo": "story",
+      "quando": "2027-03-07 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0307_reel_moema2_reel_moema2.mp4"
+      ]
+    },
+    "st45_0308_nex_portaria": {
+      "tipo": "story",
+      "quando": "2027-03-08 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0308_nex_portaria_nex_portaria_1_st.jpg"
+      ]
+    },
+    "st45_0309_reel_itaim": {
+      "tipo": "story",
+      "quando": "2027-03-09 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0309_reel_itaim_reel_itaim.mp4"
+      ]
+    },
+    "st45_0310_escada_a": {
+      "tipo": "story",
+      "quando": "2027-03-10 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0310_escada_a_escada_a.mp4"
+      ]
+    },
+    "st45_0311_reel_higienopolis": {
+      "tipo": "story",
+      "quando": "2027-03-11 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0311_reel_higienopolis_reel_higienopolis.mp4"
+      ]
+    },
+    "st45_0312_nex_fachada": {
+      "tipo": "story",
+      "quando": "2027-03-12 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0312_nex_fachada_nex_fachada_1_st.jpg"
+      ]
+    },
+    "st45_0313_carrossel_2027": {
+      "tipo": "story",
+      "quando": "2027-03-13 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0313_carrossel_2027_carrossel_2027_1_st.jpg",
+        "esteira/2027-02_extra_st/st45_0313_carrossel_2027_carrossel_2027_2_st.jpg",
+        "esteira/2027-02_extra_st/st45_0313_carrossel_2027_carrossel_2027_3_st.jpg",
+        "esteira/2027-02_extra_st/st45_0313_carrossel_2027_carrossel_2027_4_st.jpg",
+        "esteira/2027-02_extra_st/st45_0313_carrossel_2027_carrossel_2027_5_st.jpg",
+        "esteira/2027-02_extra_st/st45_0313_carrossel_2027_carrossel_2027_6_st.jpg"
+      ]
+    },
+    "st45_0314_nex_coworking": {
+      "tipo": "story",
+      "quando": "2027-03-14 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0314_nex_coworking_nex_coworking_1_st.jpg"
+      ]
+    },
+    "st45_0315_escada_b": {
+      "tipo": "story",
+      "quando": "2027-03-15 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0315_escada_b_escada_b.mp4"
+      ]
+    },
+    "st45_0316_linha_tempo": {
+      "tipo": "story",
+      "quando": "2027-03-16 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0316_linha_tempo_linha_tempo_1_st.jpg"
+      ]
+    },
+    "st45_0317_nex_varanda": {
+      "tipo": "story",
+      "quando": "2027-03-17 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0317_nex_varanda_nex_varanda_1_st.jpg"
+      ]
+    },
+    "st45_0318_reel_shortstay": {
+      "tipo": "story",
+      "quando": "2027-03-18 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0318_reel_shortstay_reel_shortstay.mp4"
+      ]
+    },
+    "st45_0319_nex_reel_lazer": {
+      "tipo": "story",
+      "quando": "2027-03-19 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0319_nex_reel_lazer_nex_reel_lazer.mp4"
+      ]
+    },
+    "st45_0320_nex_reel_moema": {
+      "tipo": "story",
+      "quando": "2027-03-20 12:05 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "esteira/2027-02_extra_st/st45_0320_nex_reel_moema_nex_reel_moema.mp4"
+      ]
     }
   }
 }
