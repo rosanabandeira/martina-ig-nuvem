@@ -2,6 +2,7 @@
   "base_url": "https://martinacorretora.com.br/ig",
   "semana": "S13 (02-29/10/2026) + historico",
   "slots": {
+    "avulso_20261222_bate_papo": {"tipo": "story", "quando": "2026-12-22 18:00 (SP)", "legenda": "", "arquivos": ["https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/avulsos/2026-12-22/story_bate_papo.jpg"]},
     "anfitriao_post_27_08": {
       "tipo": "feed",
       "quando": "2026-08-27 12:00 (SP)",
