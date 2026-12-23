@@ -2,7 +2,14 @@
   "base_url": "https://martinacorretora.com.br/ig",
   "semana": "S13 (02-29/10/2026) + historico",
   "slots": {
-    "avulso_20261222_bate_papo": {"tipo": "story", "quando": "2026-12-22 18:00 (SP)", "legenda": "", "arquivos": ["https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/avulsos/2026-12-22/story_bate_papo.jpg"]},
+    "avulso_20261222_bate_papo": {
+      "tipo": "story",
+      "quando": "2026-12-22 18:00 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/avulsos/2026-12-22/story_bate_papo.jpg"
+      ]
+    },
     "anfitriao_post_27_08": {
       "tipo": "feed",
       "quando": "2026-08-27 12:00 (SP)",
@@ -4690,6 +4697,22 @@
       "legenda": "3 motivos para olhar o Nex One Cotovia, em Moema: perto do metrô Eucaliptos, piscina no rooftop e um fluxo pensado para quem investe. O terceiro está no vídeo.\n\nMe chama no direct para saber mais.\nMartina Corretora\n\n#moema #imovelnaplanta #nexonecotovia #saopaulo",
       "arquivos": [
         "esteira/loop-2026-12-22-dela/lp_20261229_cotovia_3_motivos_cotovia_3_motivos.mp4"
+      ]
+    },
+    "noticia_2026-12-23_feed": {
+      "tipo": "feed",
+      "quando": "2026-12-23 07:00 (SP)",
+      "legenda": "O Boletim Focus, divulgado pelo Banco Central em 21 de dezembro, mostra que o mercado financeiro reduziu a projeção para a Selic no fim de 2027: de 13% para 12,75% ao ano. Hoje a taxa está em 13,75%.\n\nPara quem quer comprar imóvel, é hora de organizar o plano com calma: definir o valor da entrada, entender as parcelas durante a obra e planejar o saldo na entrega. Projeções podem mudar, e quem se planeja decide com mais segurança na hora de construir patrimônio.\n\nEm Moema, o Nex One Cotovia | Arapanés tem entrega prevista para agosto de 2029, a 2 minutos a pé do metrô Eucaliptos.\n\nQuer entender por onde começar? Comenta AGENDA que eu te mando o link para um bate-papo de 30 minutos.\nFonte: Boletim Focus, Banco Central (via Agência Brasil), 21/12/2026.",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-12-23/feed.jpg"
+      ]
+    },
+    "noticia_2026-12-23_story": {
+      "tipo": "story",
+      "quando": "2026-12-23 07:01 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-12-23/story.jpg"
       ]
     }
   }
