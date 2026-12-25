@@ -4714,6 +4714,22 @@
       "arquivos": [
         "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-12-23/story.jpg"
       ]
+    },
+    "noticia_2026-12-25_feed": {
+      "tipo": "feed",
+      "quando": "2026-12-25 07:00 (SP)",
+      "legenda": "Pesquisa da Brain Inteligência Estratégica, divulgada em 22 de dezembro de 2026, mostra que sair da casa dos pais passou de 13% para 19% das motivações de quem pretende comprar um imóvel, o maior percentual da série histórica. A maior intenção de compra está entre quem tem de 25 a 28 anos: 63%.\n\nPara quem está nesse momento, o primeiro imóvel é o começo de um patrimônio próprio, com endereço seu e mais segurança para os próximos passos.\n\nEm Moema, o Nex One Cotovia | Arapanés, na Av. Cotovia, 756, tem studios de 20 m², 1 dormitório de 24 a 28 m² e 2 dormitórios de 38 m², a 2 minutos a pé do metrô Eucaliptos. Quem compra ali ganha transporte perto de casa e tem o Parque Ibirapuera e o Shopping Ibirapuera na região. A entrega está prevista para agosto de 2029, o que permite planejar a compra com antecedência.\n\nQuer entender por onde começar? Comenta AGENDA que eu te mando o link para um bate-papo de 30 minutos.\nFonte: Brain Inteligência Estratégica, via Exame, 22/12/2026.",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-12-25/feed.jpg"
+      ]
+    },
+    "noticia_2026-12-25_story": {
+      "tipo": "story",
+      "quando": "2026-12-25 07:01 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-12-25/story.jpg"
+      ]
     }
   }
 }
