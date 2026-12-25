@@ -161,14 +161,19 @@ def preparar(chave, slot, base):
     return saida
 
 
+def adaptar(texto, atalho):
+    """"link da bio" só existe no Instagram: troca pelo endereço, que leva à mesma página de links."""
+    return re.sub(r"link (da|na) bio", f"link martinacorretora.com.br/{atalho}", texto, flags=re.I)
+
+
 def titulo_e_descricao(slot, short=True):
-    legenda = (slot.get("legenda") or "").strip()
+    legenda = adaptar((slot.get("legenda") or "").strip(), "yt")
     linhas = [l.strip() for l in legenda.splitlines() if l.strip()]
     primeira = re.sub(r"[<>]", "", linhas[0] if linhas else "Martina Corretora")
     titulo = primeira if len(primeira) <= 90 else primeira[:87].rsplit(" ", 1)[0] + "..."
     if short:
         titulo = f"{titulo} #Shorts"[:100]
-    descricao = re.sub(r"[<>]", "", legenda)[:4800] + "\n\nMartina Corretora | martinacorretora.com.br"
+    descricao = re.sub(r"[<>]", "", legenda)[:4800] + "\n\nMartina Corretora | https://martinacorretora.com.br/yt"
     tags = list(dict.fromkeys(t.lower() for t in re.findall(r"#(\w+)", legenda)))[:15]
     return titulo, descricao, tags
 
