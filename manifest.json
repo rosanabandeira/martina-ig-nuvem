@@ -4746,6 +4746,14 @@
       "arquivos": [
         "esteira/loop-2026-12-25-site/lp_20270102_site_busca_lp_20270102_site_busca.mp4"
       ]
+    },
+    "st_mcmv_1226": {
+      "tipo": "story",
+      "quando": "2026-12-26 15:47 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/avulsos/2026-12-26_mcmv/story.jpg"
+      ]
     }
   }
 }
