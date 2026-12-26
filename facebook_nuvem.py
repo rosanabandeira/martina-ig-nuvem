@@ -66,6 +66,10 @@ def main():
     ler = lambda p, padrao: json.loads(p.read_text(encoding="utf-8")) if p.exists() else padrao
     estado = ler(FEITOS, {"desde": datetime.now().strftime("%Y-%m-%d %H:%M"), "posts": {}})
     manifest = ler(AQUI / "manifest.json", {})
+    try:  # número para o relatório semanal
+        estado["seguidores"] = chamar("GET", f"{API}/{PAGINA}", params={"fields": "followers_count", "access_token": token})["followers_count"]
+    except Exception as e:
+        print("seguidores: sem leitura", e)
     base, erros = manifest["base_url"].rstrip("/"), 0
     fila = list(pendentes(manifest, ler(AQUI / "publicados.json", {}), estado["posts"], estado["desde"]))
     for nome, slot in fila[:MAX_POR_RODADA]:
