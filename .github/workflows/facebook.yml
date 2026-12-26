@@ -1,0 +1,32 @@
+name: Facebook (espelho do Instagram)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 11,16,19,22 * * *"   # 08:47, 13:47, 16:47 e 19:47 SP
+permissions:
+  contents: write
+concurrency:
+  group: facebook-espelho
+  cancel-in-progress: false
+jobs:
+  espelhar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publicar no Facebook
+        env:
+          FB_TOKEN: ${{ secrets.FB_TOKEN }}
+          TZ: America/Sao_Paulo
+        run: python facebook_nuvem.py
+      - name: Guardar o que ja foi publicado
+        if: always()
+        run: |
+          [ -f facebook_publicados.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add facebook_publicados.json
+          git diff --cached --quiet || (git commit -q -m "Facebook: publicados" && git pull -q --rebase && git push -q)
