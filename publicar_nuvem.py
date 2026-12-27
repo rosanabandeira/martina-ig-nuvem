@@ -147,7 +147,21 @@ def publicar_slot(nome, dry_run=False):
         if slot.get("teste"):
             # trial reels so existem na API a partir de dez/2025 (v21 recusa)
             caminho = GRAPH_BASE.rsplit("/", 1)[0] + "/v24.0/" + caminho
-        cid = _post(caminho, dados)["id"]
+        if slot.get("capa"):
+            capa = slot["capa"] if slot["capa"].startswith("http") else f"{base}/{slot['capa']}"
+            _conferir_midia_no_ar([capa])
+            dados["cover_url"] = capa
+        if slot.get("colaboradores"):
+            dados["collaborators"] = json.dumps(slot["colaboradores"])
+        try:
+            cid = _post(caminho, dados)["id"]
+        except IGError as e:
+            if "collaborators" not in dados:
+                raise
+            # convite recusado pela API: publica sem o convite (o @ continua na legenda)
+            log(f"AVISO: convite de colaboracao recusado ({e}); publicando sem o convite")
+            dados.pop("collaborators")
+            cid = _post(caminho, dados)["id"]
         _esperar_video(cid)
         if dry_run:
             log(f"[DRY-RUN] reel montado, NAO publicado. container={cid}")
