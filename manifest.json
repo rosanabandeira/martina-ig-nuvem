@@ -4939,6 +4939,22 @@
       "colaboradores": [
         "severinaantoniada"
       ]
+    },
+    "noticia_2026-12-28_feed": {
+      "tipo": "feed",
+      "quando": "2026-12-28 07:00 (SP)",
+      "legenda": "“Gente para comprar tem muita.” A frase é de Jorge Santos, presidente da ABMI (Associação Brasileira do Mercado Imobiliário), em entrevista publicada pelo Portas em 25/12/2026. Para ele, o desafio está na aprovação do crédito, e o primeiro trimestre de 2027 deve ser de ajuste.\n\nPara quem quer comprar, o recado é chegar preparado: juntar a entrada, manter a renda menos comprometida e simular o financiamento antes de escolher o imóvel. É assim que o plano de construir patrimônio ganha segurança.\n\nSe Moema está no seu radar, conheça o Nex One Cotovia | Arapanés: studios, 1 e 2 dormitórios a 2 minutos a pé do metrô Eucaliptos, com entrega prevista para agosto de 2029.\n\nQuer entender por onde começar? Comenta AGENDA que eu te mando o link para um bate-papo de 30 minutos.\nFonte: Portas, 25/12/2026.",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-12-28/feed.jpg"
+      ]
+    },
+    "noticia_2026-12-28_story": {
+      "tipo": "story",
+      "quando": "2026-12-28 07:01 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-12-28/story.jpg"
+      ]
     }
   }
 }
