@@ -211,7 +211,10 @@ def pendentes(manifest, feitos):
             continue
         if info.get("em", "") < (inicio_reels if slot["tipo"] == "reel" else inicio):
             continue
-        chaves = [nome] + ([nome + SUFIXO_VIDEO] if slot["tipo"] == "reel" else [])
+        # 30/12/2026 (Rosana): so Reel em pe, com legenda; sem foto, sem versao deitada, sem acervo antigo
+        if slot["tipo"] != "reel" or not slot.get("legenda", "").strip() or info.get("em", "") < "2026-12-30":
+            continue
+        chaves = [nome]
         (fila if info.get("em", "") >= inicio else atrasados).extend(c for c in chaves if c not in feitos)
     fila.sort(key=lambda c: (c.startswith("teste_"), not c.startswith("d45_")))  # d45_ na frente da cota  # o de teste vai pro fim da fila (nao e prioridade)
     return fila + atrasados   # o que e novo sai primeiro; Reels antigos vao entrando depois
