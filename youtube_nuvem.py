@@ -16,6 +16,7 @@ Uso:
 import os, sys, json, subprocess, tempfile, urllib.request, re
 from pathlib import Path
 from datetime import datetime, timedelta
+import cta_site
 
 AQUI = Path(__file__).resolve().parent
 REPO = AQUI  # versao da nuvem: roda dentro do proprio repositorio (GitHub Actions)
@@ -157,6 +158,13 @@ def preparar(chave, slot, base):
         ffmpeg([*entradas, "-f", "lavfi", "-t", f"{seg * len(fotos)}", "-i", "anullsrc=r=44100:cl=stereo",
                 "-filter_complex", ";".join(filtros) + ";" + junta, "-map", "[out]", "-map", f"{len(fotos)}:a",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-shortest", str(saida)])
+    # tela final com o endereço do site (01/01/2027); se falhar, publica o vídeo sem ela
+    try:
+        com = saida.with_name(saida.stem + "_site.mp4")
+        cta_site.com_tela_final(saida, slot.get("legenda", ""), "yt", com)
+        com.replace(saida)
+    except Exception as e:
+        log(f"sem tela final em {chave}: {e}")
     log(f"Preparado {chave} -> fila/{saida.name}")
     return saida
 
@@ -167,13 +175,12 @@ def adaptar(texto, atalho):
 
 
 def titulo_e_descricao(slot, short=True):
-    legenda = adaptar((slot.get("legenda") or "").strip(), "yt")
-    linhas = [l.strip() for l in legenda.splitlines() if l.strip()]
-    primeira = re.sub(r"[<>]", "", linhas[0] if linhas else "Martina Corretora")
+    legenda = (slot.get("legenda") or "").strip()
+    primeira = re.sub(r"[<>]", "", cta_site.separar(legenda)[0])
     titulo = primeira if len(primeira) <= 90 else primeira[:87].rsplit(" ", 1)[0] + "..."
     if short:
         titulo = f"{titulo} #Shorts"[:100]
-    descricao = re.sub(r"[<>]", "", legenda)[:4800] + "\n\nMartina Corretora | https://martinacorretora.com.br/yt"
+    descricao = re.sub(r"[<>]", "", cta_site.descricao(legenda, "yt", clicavel=not short))[:4900]
     tags = list(dict.fromkeys(t.lower() for t in re.findall(r"#(\w+)", legenda)))[:15]
     return titulo, descricao, tags
 
@@ -191,6 +198,34 @@ def subir(yt, arquivo, titulo, descricao, tags, privacidade):
     while resp is None:
         _, resp = req.next_chunk()
     return resp
+
+
+def atualizar_antigos(maximo=15):
+    """Troca a descrição dos vídeos já publicados, aos poucos (cada troca gasta cota da API)."""
+    manifest = json.loads((REPO / "manifest.json").read_text(encoding="utf-8"))
+    feitos = ler_json(FEITOS, {})
+    falta = [k for k, v in feitos.items() if v.get("id") and not v.get("desc_v2")
+             and (manifest["slots"].get(k.removesuffix(SUFIXO_VIDEO), {}).get("legenda") or "").strip()][-maximo:]
+    if not falta:
+        return
+    yt = servico()
+    itens = yt.videos().list(part="snippet", id=",".join(feitos[k]["id"] for k in falta)).execute()["items"]
+    atuais = {i["id"]: i["snippet"] for i in itens}
+    for k in falta:
+        v = feitos[k]
+        antigo = atuais.get(v["id"])
+        if antigo:
+            _, desc, _ = titulo_e_descricao(manifest["slots"][k.removesuffix(SUFIXO_VIDEO)], short=not k.endswith(SUFIXO_VIDEO))
+            novo = {x: antigo[x] for x in ("title", "categoryId", "tags", "defaultLanguage") if x in antigo}
+            try:
+                yt.videos().update(part="snippet", body={"id": v["id"], "snippet": {**novo, "description": desc}}).execute()
+            except Exception as e:
+                log(f"ERRO ao atualizar descrição de {k}: {e}")
+                break
+            v["desc_antiga"] = antigo.get("description", "")
+            log(f"descrição atualizada: {k}")
+        v["desc_v2"] = True
+        FEITOS.write_text(json.dumps(feitos, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 # ---------- rodada ----------
@@ -292,4 +327,9 @@ if __name__ == "__main__":
     TOKEN.write_text(segredo, encoding="utf-8")
     servico()  # falha aqui se o token nao servir, sem marcar a nuvem como ativa
     (AQUI / "youtube_nuvem_ativa.txt").write_text("o robo local para quando este arquivo existe\n", encoding="utf-8")
-    sys.exit(1 if rodada() else 0)
+    erros = rodada()
+    try:
+        atualizar_antigos()
+    except Exception as e:
+        log(f"descrições antigas: {e}")
+    sys.exit(1 if erros else 0)

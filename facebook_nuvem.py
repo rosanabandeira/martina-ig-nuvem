@@ -9,6 +9,7 @@ import json, os, re, sys
 from datetime import datetime
 from pathlib import Path
 import requests
+import cta_site
 
 AQUI = Path(__file__).resolve().parent
 FEITOS = AQUI / "facebook_publicados.json"
@@ -29,23 +30,26 @@ def post(caminho, token, **dados):
     return chamar("POST", f"{API}/{caminho}", data={**dados, "access_token": token})
 
 
-def legenda(slot):
-    return re.sub(r"link (da|na) bio", "link martinacorretora.com.br/links", slot.get("legenda", ""), flags=re.I)
+LINKS_POR_MES = 8   # o Facebook limita publicações de Página com link para fora
 
 
-def publicar(token, slot, urls):
+def legenda(slot, com_link=True):
+    return cta_site.descricao(slot.get("legenda", ""), "fb", com_link=com_link, clicavel=True)
+
+
+def publicar(token, slot, urls, com_link):
     videos = [u for u in urls if u.lower().endswith((".mp4", ".mov"))]
     if videos:
         ini = post(f"{PAGINA}/video_reels", token, upload_phase="start")
         chamar("POST", ini["upload_url"], headers={"Authorization": f"OAuth {token}", "file_url": videos[0]})
         post(f"{PAGINA}/video_reels", token, upload_phase="finish", video_id=ini["video_id"],
-             video_state="PUBLISHED", description=legenda(slot))
+             video_state="PUBLISHED", description=legenda(slot, com_link))
         return ini["video_id"]
     if len(urls) == 1:
-        return post(f"{PAGINA}/photos", token, url=urls[0], caption=legenda(slot))["id"]
+        return post(f"{PAGINA}/photos", token, url=urls[0], caption=legenda(slot, com_link))["id"]
     fotos = [post(f"{PAGINA}/photos", token, url=u, published="false")["id"] for u in urls]
     anexos = {f"attached_media[{i}]": json.dumps({"media_fbid": f}) for i, f in enumerate(fotos)}
-    return post(f"{PAGINA}/feed", token, message=legenda(slot), **anexos)["id"]
+    return post(f"{PAGINA}/feed", token, message=legenda(slot, com_link), **anexos)["id"]
 
 
 def pendentes(manifest, publicados, feitos, desde):
@@ -75,7 +79,9 @@ def main():
     for nome, slot in fila[:MAX_POR_RODADA]:
         try:
             urls = [a if a.startswith("http") else f"{base}/{a}" for a in slot["arquivos"]]
-            estado["posts"][nome] = {"em": datetime.now().strftime("%Y-%m-%d %H:%M"), "id": publicar(token, slot, urls)}
+            mes = datetime.now().strftime("%Y-%m")
+            com_link = sum(1 for p in estado["posts"].values() if p.get("link") and p["em"].startswith(mes)) < LINKS_POR_MES
+            estado["posts"][nome] = {"em": datetime.now().strftime("%Y-%m-%d %H:%M"), "id": publicar(token, slot, urls, com_link), "link": com_link}
             print("PUBLICADO", nome)
         except Exception as e:
             erros += 1
