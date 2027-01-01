@@ -5229,6 +5229,22 @@
       "arquivos": [
         "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2026-12-30/story.jpg"
       ]
+    },
+    "noticia_2027-01-01_feed": {
+      "tipo": "feed",
+      "quando": "2027-01-01 07:00 (SP)",
+      "legenda": "O IBGE divulgou em 29/12 que a taxa de desemprego ficou em 5,0% no trimestre encerrado em novembro de 2026, a menor da série iniciada em 2012. O rendimento médio real do trabalho chegou a R$ 3.843, o maior da série.\n\nPara quem quer comprar imóvel, trabalho e renda são a base do plano: é com eles que se organiza a entrada, se comprova renda no banco e se escolhe uma parcela que cabe no orçamento. Um plano bem feito ajuda a construir patrimônio com segurança. Como economistas preveem atividade mais fraca em 2027, vale fazer as contas com folga.\n\nEm Moema, o Nex One Cotovia, na Av. Cotovia, 756, tem studios, 1 e 2 dorms com entrega prevista para agosto de 2029.\n\nQuer entender por onde começar? Comenta AGENDA que eu te mando o link para um bate-papo de 30 minutos.\nFonte: IBGE (PNAD Contínua), 29/12/2026.",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2027-01-01/feed.jpg"
+      ]
+    },
+    "noticia_2027-01-01_story": {
+      "tipo": "story",
+      "quando": "2027-01-01 07:01 (SP)",
+      "legenda": "",
+      "arquivos": [
+        "https://raw.githubusercontent.com/rosanabandeira/martina-ig-nuvem/master/noticias/2027-01-01/story.jpg"
+      ]
     }
   }
 }
