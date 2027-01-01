@@ -43,22 +43,9 @@ def pendentes():
 
 
 def limitar(slots, publicados, nomes, agora):
-    """Rosana, 30/12/2026: a partir de 31/12, so 1 video por dia no feed e nenhuma foto de feed.
-    Stories continuam. Nada e apagado: o que fica de fora continua no manifest."""
-    if agora.strftime("%Y-%m-%d") < "2026-12-31":
-        return nomes
-    hoje = agora.strftime("%Y-%m-%d")
-    ja_saiu = any(slots.get(n, {}).get("tipo") == "reel" and i.get("em", "").startswith(hoje)
-                  and i.get("status") not in ("falhou", "aguardando_midia") for n, i in publicados.items())
-    saida = []
-    for nome in nomes:
-        tipo = slots[nome].get("tipo")
-        if tipo == "story":
-            saida.append(nome)
-        elif tipo == "reel" and not ja_saiu and not slots[nome].get("pausado"):
-            saida.append(nome)
-            ja_saiu = True
-    return saida
+    """Rosana, 01/01/2027: sem limite de 1 video por dia; Reels, fotos e carrosseis voltam.
+    Continua de fora so o que esta marcado como pausado (stories passam sempre)."""
+    return [n for n in nomes if slots[n].get("tipo") == "story" or not slots[n].get("pausado")]
 
 
 def marcar(slot, status):
