@@ -73,7 +73,7 @@ def descricao(legenda, rede, com_link=True, clicavel=False):
     if com_link:
         cta = f"👉 {chamada}:\n{'https://' if clicavel else ''}{url}"
     else:
-        cta = f"👉 {chamada}. Está no nosso site, no link do perfil."
+        cta = f"👉 {chamada}. Está no nosso site: busque Martina Corretora no Google."
     partes = [gancho, cta, corpo, f"{busca} · Martina Corretora", hashtags]
     return "\n\n".join(p for p in partes if p)
 
